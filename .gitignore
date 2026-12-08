@@ -1,0 +1,10 @@
+# The index is made of what someone actually said. Keep it out of the repo.
+# Default output location is ~/.dsh/quote-index/, but guard the local names too.
+/quotes.md
+/quotes-*.md
+/index-*.md
+/output/
+
+# scratch
+*.log
+tmp/
